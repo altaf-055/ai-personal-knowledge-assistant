@@ -1,7 +1,13 @@
 # 🧠 AI Personal Knowledge Assistant
 
+**Turn disparate documents into a private, grounded, semantic intelligence second brain.**  
+Featuring end-to-end Retrieval-Augmented Generation (RAG), HNSW vector indexing, zero-hallucination citations, and enterprise-grade Row-Level Security.
+
+**🚀 Live Demo (Vercel):** [https://ai-personal-knowledge-assistant-9ed4jcv4m-altaf-c74f.vercel.app/chat](https://ai-personal-knowledge-assistant-9ed4jcv4m-altaf-c74f.vercel.app/chat)
+
 <div align="center">
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-personal-knowledge-assistant-9ed4jcv4m-altaf-c74f.vercel.app/chat)
 ![Next.js 15](https://img.shields.io/badge/Next.js%2015-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![React 19](https://img.shields.io/badge/React%2019-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript%205.7-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
@@ -9,13 +15,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vercel AI SDK](https://img.shields.io/badge/Vercel%20AI%20SDK-black?style=for-the-badge&logo=vercel&logoColor=white)
 
-<p align="center">
-  <strong>Turn disparate documents into a private, grounded, semantic intelligence second brain.</strong>
-  <br />
-  Featuring end-to-end Retrieval-Augmented Generation (RAG), HNSW vector indexing, zero-hallucination citations, and enterprise-grade Row-Level Security.
-</p>
-
-[Explore Documentation](#-architecture-overview) • [Quickstart Guide](#-installation-guide) • [Supported Formats](#-supported-file-types) • [Security & RLS](#-security--isolation)
+[🚀 Live Demo](https://ai-personal-knowledge-assistant-9ed4jcv4m-altaf-c74f.vercel.app/chat) • [Explore Documentation](#-architecture-overview) • [Quickstart Guide](#-installation-guide) • [Supported Formats](#-supported-file-types) • [Security & RLS](#-security--isolation)
 
 </div>
 
@@ -301,8 +301,8 @@ $$;
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/your-username/ai-personal-knowledge-assistant.git
-cd ai-personal-knowledge-assistant/ai-knowledge-assistant
+git clone https://github.com/altaf-055/ai-personal-knowledge-assistant.git
+cd ai-personal-knowledge-assistant
 ```
 
 ### Step 2: Install Dependencies
@@ -344,6 +344,10 @@ OPENAI_API_KEY=OPENAI_API_KEY=YOUR_OPENROUTER_API_KEY
 ---
 
 ## 🖥️ Usage Instructions
+
+### 🌐 Try the Live Hosted Application
+Access the deployed application directly on Vercel:  
+👉 **[AI Knowledge Assistant](https://ai-personal-knowledge-assistant-9ed4jcv4m-altaf-c74f.vercel.app/chat)**
 
 ### Run the Development Server
 ```bash
@@ -464,8 +468,8 @@ Developed with care by **Sk Altaf**
 *Specializing in High-Performance Full-Stack Systems, Distributed AI Architectures, and Retrieval-Augmented Generation.*
 
 * **Portfolio / Website:** [Available upon request]
-* **GitHub:** [@your-github](https://github.com/)
-* **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/)
+* **GitHub:** [@altaf-055](https://github.com/altaf-055)
+* **LinkedIn:** [shaikalthaf-dev](https://www.linkedin.com/in/shaikalthaf-dev)
 
 ---
 
